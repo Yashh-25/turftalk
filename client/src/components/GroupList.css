@@ -1,0 +1,20 @@
+/* client/src/components/GroupsList.css */
+
+.group-card-link {
+  text-decoration: none; /* Removes the underline from the link */
+  color: inherit;      /* Makes the text color normal (not blue) */
+}
+
+.group-card-link:hover {
+  color: inherit; /* Keeps the text color normal on hover */
+}
+
+.group-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.group-card:hover {
+  transform: scale(1.02); /* Makes the card slightly larger on hover */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Adds a soft shadow on hover */
+  cursor: pointer;
+}
